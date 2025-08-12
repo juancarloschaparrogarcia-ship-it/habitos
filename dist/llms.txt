@@ -1,0 +1,2 @@
+## Pages
+- [Sistema de Gestión de Reparaciones](/): Sistema completo para gestión de reparaciones de dispositivos móviles y equipos electrónicos
